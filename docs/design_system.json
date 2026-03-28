@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "project_name": "工业机器人培训",
+    "source_mode": "requirements",
+    "style": "industrial_minimal",
+    "description": "工业机器人培训企业官网 - 简约大气风格，体现专业性和技术感"
+  },
+  "colors": {
+    "primary": "#1a56db",
+    "primary_dark": "#1e40af",
+    "secondary": "#0f172a",
+    "accent": "#f97316",
+    "accent_light": "#fb923c",
+    "background": "#ffffff",
+    "background_alt": "#f8fafc",
+    "surface": "#f1f5f9",
+    "text_primary": "#0f172a",
+    "text_secondary": "#475569",
+    "text_muted": "#94a3b8",
+    "border": "#e2e8f0",
+    "border_light": "#f1f5f9"
+  },
+  "typography": {
+    "font_primary": "Noto Sans SC",
+    "font_display": "Noto Sans SC",
+    "sizes": {
+      "h1": "3.5rem",
+      "h2": "2.5rem",
+      "h3": "1.75rem",
+      "h4": "1.25rem",
+      "body": "1rem",
+      "small": "0.875rem"
+    },
+    "weights": {
+      "bold": 700,
+      "semibold": 600,
+      "medium": 500,
+      "regular": 400
+    }
+  },
+  "spacing": {
+    "unit": 4,
+    "scale": [4, 8, 12, 16, 24, 32, 48, 64, 80, 96, 128]
+  },
+  "border_radius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px",
+    "full": "9999px"
+  },
+  "gradients": {
+    "hero": "linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #1a56db 100%)",
+    "accent": "linear-gradient(135deg, #f97316 0%, #fb923c 100%)",
+    "surface": "linear-gradient(180deg, #ffffff 0%, #f8fafc 100%)",
+    "dark": "linear-gradient(180deg, #0f172a 0%, #1e293b 100%)"
+  },
+  "shadows": {
+    "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+    "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+    "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+    "xl": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)",
+    "card_hover": "0 25px 50px -12px rgba(0, 0, 0, 0.15)"
+  },
+  "effects": {
+    "blur": {
+      "sm": "4px",
+      "md": "8px",
+      "lg": "16px"
+    },
+    "transition": {
+      "fast": "0.15s ease",
+      "normal": "0.3s ease",
+      "slow": "0.5s ease"
+    }
+  }
+}

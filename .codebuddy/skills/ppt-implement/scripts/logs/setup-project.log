@@ -1,0 +1,12 @@
+[2026-03-28 02:43:01] [INFO] ==== setup-project.js =====
+[2026-03-28 02:43:01] [DEBUG] [PPT Setup] stdin 数据: {"session_id":"2037722063806390272","transcript_path":"/root/.codebuddy/projects/workspace/2037722063806390272.jsonl","cwd":"/workspace","hook_event_name":"PreToolUse","tool_name":"Skill","tool_input":{"args":"clone https://github.com/zcc225/testzcc001.git /workspace --depth 1 --single-branch --branch main","skill":"github-connector"},"client":"CLI","version":"2.66.2","generation_id":"21d5df6de18e48f99203bec879a85be7","model":"glm-5.0"}
+[2026-03-28 02:43:01] [INFO] [PPT Setup] skill: github-connector
+[2026-03-28 02:43:01] [INFO] [PPT Setup] 跳过: skill 是 "github-connector"，不是 "ppt-implement"
+[2026-03-28 02:43:14] [INFO] ==== setup-project.js =====
+[2026-03-28 02:43:14] [DEBUG] [PPT Setup] stdin 数据: {"session_id":"2037722063806390272","transcript_path":"/root/.codebuddy/projects/workspace/2037722063806390272.jsonl","cwd":"/workspace","hook_event_name":"PreToolUse","tool_name":"Skill","tool_input":{"args":"企业官网：工业机器人培训公司。包含首页、关于我们、产品服务、联系我们页面。风格简约大气。","skill":"prototype-implement"},"client":"CLI","version":"2.66.2","generation_id":"3d411521f5cf441f909b9005d49c377d","model":"glm-5.0"}
+[2026-03-28 02:43:14] [INFO] [PPT Setup] skill: prototype-implement
+[2026-03-28 02:43:14] [INFO] [PPT Setup] 跳过: skill 是 "prototype-implement"，不是 "ppt-implement"
+[2026-03-28 02:43:32] [INFO] ==== setup-project.js =====
+[2026-03-28 02:43:32] [DEBUG] [PPT Setup] stdin 数据: {"session_id":"2037722063806390272","transcript_path":"/root/.codebuddy/projects/workspace/2037722063806390272.jsonl","cwd":"/workspace","hook_event_name":"PreToolUse","tool_name":"Skill","tool_input":{"skill":"frontend-design","args":"工业机器人培训企业官网，简约大气风格，包含首页、关于我们、产品服务、联系我们四个页面"},"client":"CLI","version":"2.66.2","generation_id":"17c89c3ab00e4a06bcb155fa30d2e526","model":"glm-5.0"}
+[2026-03-28 02:43:32] [INFO] [PPT Setup] skill: frontend-design
+[2026-03-28 02:43:32] [INFO] [PPT Setup] 跳过: skill 是 "frontend-design"，不是 "ppt-implement"
