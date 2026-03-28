@@ -10,6 +10,7 @@ import Index from "./pages/Index";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
+import PuzzleGame from "./pages/PuzzleGame";
 import NotFound from "./pages/NotFound";
 
 /**
@@ -49,6 +50,7 @@ function App() {
               <Route path="/about" data-genie-key="About" data-genie-title="关于我们" element={<PageTransition transition="slide-up"><About /></PageTransition>} />
               <Route path="/services" data-genie-key="Services" data-genie-title="产品服务" element={<PageTransition transition="slide-up"><Services /></PageTransition>} />
               <Route path="/contact" data-genie-key="Contact" data-genie-title="联系我们" element={<PageTransition transition="slide-up"><Contact /></PageTransition>} />
+              <Route path="/puzzle" data-genie-key="PuzzleGame" data-genie-title="拼图游戏" element={<PageTransition transition="slide-up"><PuzzleGame /></PageTransition>} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" data-genie-key="NotFound" data-genie-title="Not Found" element={<PageTransition transition="fade"><NotFound /></PageTransition>} />
             </AnimatedRoutes>

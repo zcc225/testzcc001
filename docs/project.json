@@ -1,8 +1,8 @@
 {
   "project_type": "prototype",
   "sub_project_type": "",
-  "name": "工业机器人培训官网",
-  "app_slug": "robot-training",
-  "version_description": "创建企业官网四个页面",
+  "name": "幼小衔接拼图游戏",
+  "app_slug": "puzzle-game",
+  "version_description": "添加幼小衔接学习拼图小游戏",
   "preview_type": "pc"
 }
